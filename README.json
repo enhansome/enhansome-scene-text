@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-16T03:31:50Z",
-                "open_issues": 297,
+                "open_issues": 301,
                 "owner": "PaddlePaddle",
                 "repo": "PaddleOCR",
-                "stars": 93421,
+                "stars": 93464,
                 "topics": [
                   "ai4science",
                   "chineseocr",
@@ -53,10 +53,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-13T00:06:56Z",
-                "open_issues": 543,
+                "open_issues": 544,
                 "owner": "JaidedAI",
                 "repo": "EasyOCR",
-                "stars": 30180,
+                "stars": 30185,
                 "topics": [
                   "cnn",
                   "crnn",
@@ -697,7 +697,7 @@
                 "open_issues": 1271,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77634,
+                "stars": 77631,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:47:41.228Z"
@@ -2507,7 +2507,7 @@
                 "open_issues": 120,
                 "owner": "tyxsspa",
                 "repo": "AnyText",
-                "stars": 4892,
+                "stars": 4893,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:47:41.228Z"
@@ -2654,7 +2654,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:58:31.729Z",
+    "last_updated": "2026-11-29T21:58:48.362Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers and resources for scene text detection and recognition",
