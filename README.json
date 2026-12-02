@@ -21,7 +21,7 @@
                 "open_issues": 301,
                 "owner": "PaddlePaddle",
                 "repo": "PaddleOCR",
-                "stars": 93522,
+                "stars": 93615,
                 "topics": [
                   "ai4science",
                   "chineseocr",
@@ -53,10 +53,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-13T00:06:56Z",
-                "open_issues": 544,
+                "open_issues": 546,
                 "owner": "JaidedAI",
                 "repo": "EasyOCR",
-                "stars": 30183,
+                "stars": 30188,
                 "topics": [
                   "cnn",
                   "crnn",
@@ -131,7 +131,7 @@
                 "id": 808665467,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-09-21T12:09:01Z",
+                "last_commit": "2026-12-01T12:34:46Z",
                 "open_issues": 107,
                 "owner": "Topdu",
                 "repo": "OpenOCR",
@@ -693,11 +693,11 @@
                 "id": 51117837,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-16T22:46:00Z",
+                "last_commit": "2026-12-01T17:50:15Z",
                 "open_issues": 1271,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77632,
+                "stars": 77633,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:47:41.228Z"
@@ -718,7 +718,7 @@
                 "open_issues": 203,
                 "owner": "MhLiao",
                 "repo": "DB",
-                "stars": 2269,
+                "stars": 2271,
                 "topics": [
                   "dbnet",
                   "scene-text-detection"
@@ -901,7 +901,7 @@
                 "open_issues": 116,
                 "owner": "clovaai",
                 "repo": "CRAFT-pytorch",
-                "stars": 3408,
+                "stars": 3410,
                 "topics": [
                   "craft",
                   "curved-text",
@@ -931,7 +931,7 @@
                 "open_issues": 203,
                 "owner": "MhLiao",
                 "repo": "DB",
-                "stars": 2269,
+                "stars": 2271,
                 "topics": [
                   "dbnet",
                   "scene-text-detection"
@@ -1523,7 +1523,7 @@
                 "open_issues": 51,
                 "owner": "baudm",
                 "repo": "parseq",
-                "stars": 749,
+                "stars": 750,
                 "topics": [
                   "computer-vision",
                   "eccv",
@@ -1553,7 +1553,7 @@
                 "open_issues": 51,
                 "owner": "baudm",
                 "repo": "parseq",
-                "stars": 749,
+                "stars": 750,
                 "topics": [
                   "computer-vision",
                   "eccv",
@@ -2507,7 +2507,7 @@
                 "open_issues": 120,
                 "owner": "tyxsspa",
                 "repo": "AnyText",
-                "stars": 4896,
+                "stars": 4897,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:47:41.228Z"
@@ -2654,7 +2654,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:20:49.864Z",
+    "last_updated": "2026-12-02T12:47:55.107Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers and resources for scene text detection and recognition",
